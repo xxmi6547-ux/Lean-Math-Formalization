@@ -18,6 +18,12 @@ This repository collects undergraduate learning exercises in Lean 4 and Mathlib,
 
 部分练习使用 Mathlib 已有的定理及证明策略；欧几里得定理练习使用 Lean 核心库。代码中的中文注释用于理解定义、证明步骤及战术的作用。
 
+## AI 辅助说明 / AI Assistance
+
+本仓库中的形式化证明代码均借助生成式 AI 工具辅助编写，主要用于学习 Lean 4 的基本语法、证明策略以及数学定理的形式化表达。项目旨在探索数学与计算机辅助证明的结合，并记录个人学习过程。
+
+All formal proof code in this repository was developed with the assistance of generative AI. The project focuses on learning Lean 4 syntax, proof tactics, and mathematical formalization, while documenting personal learning progress.
+
 ## 环境与检查 / Environment and checking
 
 项目保留原有的 `lean-toolchain`、`lakefile.toml` 与 `lake-manifest.json`。原项目配置指定 Lean 4.35.0 及对应的 Mathlib 版本。
